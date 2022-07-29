@@ -183,7 +183,7 @@ jenkins에서는 jenkins라는 계정을 사용하고 이 계정에는 pem키에
     2. Stores scoped to Jenkins > global > Add Credntials 선택
     3. ssh 정보 입력
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f898277d-55b3-4932-b710-1c9dfc122916/Untitled.png)
+![image](https://user-images.githubusercontent.com/52141636/181700034-171ae0a5-1b9b-4e09-8b4e-5b2a3773cc53.png)
 
         c. 원격 서버에 `공개키`를 등록한다.
 
