@@ -5,3 +5,5 @@
 # 기술 적용기  
 [Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
 [Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)
+
+# 트러블 슈팅
