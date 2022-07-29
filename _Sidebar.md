@@ -1,6 +1,6 @@
 # 티타임's rule 
+[팀 문화](https://github.com/woowacourse-teams/2022-teatime/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)  
 [커밋 메세지](https://github.com/woowacourse-teams/2022-teatime/wiki/commit-message-convention)
-[팀 문화](https://github.com/woowacourse-teams/2022-teatime/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
 # 기술 적용기  
 [Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
