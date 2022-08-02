@@ -9,5 +9,5 @@
 # 트러블 슈팅
 
 # 기술 공유
-[Enum의 비교](https://github.com/woowacourse-teams/2022-teatime/wiki/%5BEnum-%EB%B9%84%EA%B5%90%5D-==-vs-equals())
-[VPC 개념: 인바운드 규칙을 짜기 위한](https://github.com/woowacourse-teams/2022-teatime/wiki/VPC)
+[Enum의 비교](https://github.com/woowacourse-teams/2022-teatime/wiki/%5BEnum-%EB%B9%84%EA%B5%90%5D-==-vs-equals())  
+[VPC 개념: 인바운드 규칙을 짜기 위한](https://github.com/woowacourse-teams/2022-teatime/wiki/VPC)  
