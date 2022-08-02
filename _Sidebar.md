@@ -4,7 +4,8 @@
 
 # 기술 적용 문서화
 [Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
-[Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)
+[Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)  
+[Teatime's Logging](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-Logging)  
 
 # 트러블 슈팅
 
