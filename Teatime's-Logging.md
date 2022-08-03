@@ -14,7 +14,7 @@ ERROR : 현재 ERROR 레벨의 로그를 직접 찍지는 않음
 
 ### 개선 및 고민해 볼 사항
 1. 현재 스프링의 Default 로깅으로 400응답에 대한 로그를 warn으로 한 번 더 찍고 있음 
--> 문제가 되진 않은나 개선해 볼 필요성이 있다고 보임 
+-> 문제가 되진 않은나 개선해 볼 필요성이 있다고 보임 -> -> `spring.mvc.log-resolved-exception: off `를 yml 파일에 추가하면 해결됨 
 2. MDC.get("correlationId")
 `String correlationId = (String) MDC.get("correlationId");`
 -> 현재는 로그에 찍고 있지는 않으나 치명적 예러에 대해서 추적하는 역할을 하는 것으로 보인다. 따라서 추후 개선 사항으로 보인다. 
