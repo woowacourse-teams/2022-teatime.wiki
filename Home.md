@@ -1,7 +1,7 @@
 ## 지금은 Teatime. Let's teatime
 
 
-<p align="center"><img style="border: 1px solid black !important; " src="https://user-images.githubusercontent.com/63579113/181698279-6cef98a1-756d-4a99-b5d3-eaacc80410b8.jpg" width="600px" />
+<p align="center"><img style="border: 1px solid black !important; " src="https://user-images.githubusercontent.com/63579113/182582135-a6d21b9d-aec7-403f-9211-8ca4e4c09340.gif" width="600px" />
 
 
 |                                         Backend                                          |                                         Backend                                          |                                         Backend                                          |                                         Backend                                         |                                       Frontend                                        |                                        Frontend                                        
