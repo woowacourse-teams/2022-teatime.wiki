@@ -1,4 +1,4 @@
-## 지금은 Teatime. Let's teatime
+## Teatime right now. Let's teatime
 
 
 <p align="center"><img style="border: 1px solid black !important; " src="https://user-images.githubusercontent.com/63579113/182582135-a6d21b9d-aec7-403f-9211-8ca4e4c09340.gif" width="600px" />
