@@ -13,4 +13,4 @@
 # 👬기술 공유
 [Enum의 비교](https://github.com/woowacourse-teams/2022-teatime/wiki/%5BEnum-%EB%B9%84%EA%B5%90%5D-==-vs-equals())  
 [VPC 개념: 인바운드 규칙을 짜기 위한 베이스](https://github.com/woowacourse-teams/2022-teatime/wiki/VPC)  
-[트랜잭션: JPA는 트랜잭션 단위로 동작한다.](https://github.com/woowacourse-teams/2022-teatime/wiki/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98:-JPA%EB%8A%94-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EC%9B%80%EC%A7%81%EC%9D%B8%EB%8B%A4.)  
+[트랜잭션: JPA는 트랜잭션 단위로 동작한다.](https://github.com/woowacourse-teams/2022-teatime/wiki/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98:-JPA%EB%8A%94-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%9C%EB%8B%A4.)  
