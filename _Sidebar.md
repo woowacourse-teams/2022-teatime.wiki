@@ -6,7 +6,8 @@
 [Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
 [Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)  
 [Teatime's Logging](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-Logging)  
-[Github Action을 통한 테스트 자동화](https://github.com/woowacourse-teams/2022-teatime/wiki/Github-Action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94)
+[Teatime's 테스트 자동화](https://github.com/woowacourse-teams/2022-teatime/wiki/Github-Action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94)    
+[Teatime's mocking](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-ControllerTest)
 
 # 🚨트러블 슈팅
 
