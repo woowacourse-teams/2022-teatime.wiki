@@ -1,6 +1,6 @@
 ## 문서화의 목적
 
-현재 프로젝트의 controller를 mockito와 MockMvc를 이용해 테스트하고 있다. 를 쓰고는 있는데 사용법도 모호하고 왜 mock을 이용해 controller를 테스트해야 하고 이로 인해 얻을 수 있는 이점은 무엇인지 명확하지가 않다. 
+현재 프로젝트의 controller를 mockito와 MockMvc를 이용해 테스트하고 있다. mock을 쓰고는 있는데 사용법도 모호하고 왜 mock을 이용해 controller를 테스트해야 하고 이로 인해 얻을 수 있는 이점은 무엇인지 명확하지가 않다. 
 
 ## 왜 controller를 mockito와 MockMvc를 이용해서 테스트 할까?
 
