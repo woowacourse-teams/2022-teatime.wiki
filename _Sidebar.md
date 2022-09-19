@@ -10,7 +10,7 @@
 [Teatime's mocking](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-ControllerTest)
 
 # 🚨트러블 슈팅
-[에약이 2초가 걸린다: 알람 비동기 처리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%95%8C%EB%9E%8C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC)
+[에약이 2초가 걸린다: 알람 비동기 처리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%95%8C%EB%9E%8C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC)  
 [WAS와 DB 연결 과정에서의 에러](https://github.com/woowacourse-teams/2022-teatime/wiki/WAS%EC%99%80-DB-%EC%97%B0%EA%B2%B0-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C%EC%9D%98-%EC%97%90%EB%9F%AC)
 
 # 👬기술 공유
