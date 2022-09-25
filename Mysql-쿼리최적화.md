@@ -158,7 +158,9 @@ CREATE INDEX IDX_coachId_localDateTime ON schedule ( coach_id, local_date_time )
 테이블 풀스캔이 그대로 발생한다.
 ![explain](https://user-images.githubusercontent.com/52141636/192133171-e86ebe98-8efb-4179-acf1-1cc490ffbcfd.png)
 
-혹시 현재 DB에 데이터가 적어서 옵티마이저가 테이블 풀 스캔이 효율적이라고 생각한건 아닐까?
+## 100만개의 데이터를 적재한 Test DB에서 실행
+
+혹시 현재 DB에 데이터가 적어서 옵티마이저가 테이블 풀 스캔이 효율적이라고 생각한건 아닐까❓  
 100만개의 더미데이터가 있는 test DB에서 실행해보았다.
 
 ![Untitled3](https://user-images.githubusercontent.com/52141636/192133283-f2142583-4d41-434f-8466-d203e5f1c49e.png)
