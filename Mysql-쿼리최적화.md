@@ -111,7 +111,9 @@ EXPLAIN을 통해 실행계획을 분석할 수 있다.
     ORDER BY `schedule0_` . `local_date_time` ASC
 ```
   
-Visual Optimizer로 확인한 것과 동일하게 type 컬럼을 보니 schedule 테이블을 조회할 때 ALL(테이블 풀 스캔)이 일어나고 있음을 확인할 수 있다.
+Visual Optimizer로 확인한 것과 동일하게 type 컬럼을 보니 schedule 테이블을 조회할 때 ALL(테이블 풀 스캔)이 일어나고 있음을 확인할 수 있다.  
+<img width="753" alt="Untitled21" src="https://user-images.githubusercontent.com/52141636/192133688-cd3546b3-b795-46d5-a0f5-bf424fc17520.png">
+
 
 # 실행계획 개선 방향
 
