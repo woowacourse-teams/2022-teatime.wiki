@@ -111,9 +111,12 @@ EXPLAIN을 통해 실행계획을 분석할 수 있다.
     ORDER BY `schedule0_` . `local_date_time` ASC
 ```
   
-<img width="753" alt="Untitled21" src="https://user-images.githubusercontent.com/52141636/192133688-cd3546b3-b795-46d5-a0f5-bf424fc17520.png">
+<img width="894" alt="스크린샷 2022-09-25 오후 5 06 20" src="https://user-images.githubusercontent.com/52141636/192134226-c121590a-bdc5-4f3e-acb9-f6c4009c5d3d.png">
 
 type 컬럼을 보니 Visual Optimizer로 확인한 것과 동일하게 schedule 테이블을 조회할 때 ALL(테이블 풀 스캔)이 일어나고 있음을 확인할 수 있었다.  
+또한, `Using filesort`가 표시된 것을 통해 인덱스를 사용한 정렬이 아닌 별도 정렬이 이루어지고 있음을 알 수 있었다.  
+
+Mysql 정렬은 1)인덱스를 통한 정렬과 2)File Sort (`Using filesort`)로 이루어지는데 File Sort 정렬은 레코드가 많아지면 현저히 느려진다는 단점이 있다.
 
 # 실행계획 개선 방향
 
