@@ -201,7 +201,7 @@ EXPLAIN을 통해 확인해보니 `coach_id`와 `local_date_time`을 동시에 �
 
 ![Untitled13](https://user-images.githubusercontent.com/52141636/192133364-60403d93-d83a-4274-a28d-b1f906f05f29.png)
 
-# 결과
+# 결론
 
 마지막으로 복합인덱스를 적용했을 때와 기존 PK, FK에만 인덱스가 걸려있을때 성능차이가 얼마나 발생했는지 살펴봤다.
 <img width="1218" alt="Untitled20" src="https://user-images.githubusercontent.com/52141636/192133401-0e12ebcd-9f8c-4cab-9b24-8eb0b9002267.png">
