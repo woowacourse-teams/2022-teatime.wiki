@@ -113,33 +113,32 @@ ex)(”SELECT new UserDto([m.name](http://m.name/), m.age) From Member m”)
 ```sql
 inner join 
 
-jpql: SELECT r FROM reservation INNER JOIN r.coach c WHERE c.name =:coachName
+jpql: SELECT r 
+        FROM reservation INNER JOIN r.coach c 
+        WHERE c.name =:coachName
 
 ->
 
 sql: SELECT 
-				r.ID AS ID,
-				r.dateTime AS DATETIME, 
-				r.COACH_ID AS COACH_ID
-		 FROM
-				RESERVATION R INNER JOIN COACH C ON r.COACH_ID = C.ID
-		 WHERE
-				C.NAME = ?
+        r.ID AS ID,
+        r.dateTime AS DATETIME, 
+        r.COACH_ID AS COACH_ID
+        FROM RESERVATION R INNER JOIN COACH C ON r.COACH_ID = C.ID
+        WHERE C.NAME = ?
 ```
 
 ```sql
 fetch join 
 
-jpql: SELECT r FROM reservation FETCH JOIN r.coach c WHERE c.name =:coachName
+jpql: SELECT r 
+       FROM reservation FETCH JOIN r.coach c 
+       WHERE c.name =:coachName
 
 ->
 
-sql: SELECT 
-				R.*, C.*
-		 FROM
-				RESERVATION R INNER JOIN COACH C ON r.COACH_ID = C.ID
-		 WHERE
-				C.NAME = ?
+sql: SELECT R.*, C.*
+        FROM RESERVATION R INNER JOIN COACH C ON r.COACH_ID = C.ID
+        WHERE C.NAME = ?
 ```
 
 **JPQL의 DISTINCT 명령** 
