@@ -186,5 +186,9 @@ public class LoggingInterceptor implements HandlerInterceptor {
 확인해보니 코치메인뷰 조회 요청을 비롯한 여러 요청에서 `N+1` 문제가 발생한 것을 눈으로 확인할 수 있었다.  
 이것들을 하나씩 개선해나갈 예정이다.  
 
-
-
+## 출처
+- https://docs.jboss.org/hibernate/orm/5.2/javadocs/
+- [API의 쿼리 개수 세기 - (1) 하이버네이트를 이용한 카운팅](https://velog.io/@ohzzi/API%EC%9D%98-%EC%BF%BC%EB%A6%AC-%EA%B0%9C%EC%88%98-%EC%84%B8%EA%B8%B0-1-%ED%95%98%EC%9D%B4%EB%B2%84%EB%84%A4%EC%9D%B4%ED%8A%B8%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B9%B4%EC%9A%B4%ED%8C%85)
+- [How to intercept and modify SQL queries with the Hibernate StatementInspector](https://vladmihalcea.com/hibernate-statementinspector/)
+- https://stackoverflow.com/questions/39112308/how-i-can-configure-statementinspector-in-hibernate
+- https://likispot.tistory.com/73
