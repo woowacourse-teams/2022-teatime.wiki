@@ -183,7 +183,7 @@ public class LoggingInterceptor implements HandlerInterceptor {
 
 <img width="1558" alt="스크린샷 2022-09-28 오전 9 18 52" src="https://user-images.githubusercontent.com/52141636/192659842-dce1e781-325a-4364-898f-023708c082ee.png">
   
-확인해보니 코치메인뷰 조회 요청을 비롯한 여러 요청에서 N+1 문제가 발생한 것을 눈으로 확인할 수 있었다.  
+확인해보니 코치메인뷰 조회 요청을 비롯한 여러 요청에서 `N+1` 문제가 발생한 것을 눈으로 확인할 수 있었다.  
 이것들을 하나씩 개선해나갈 예정이다.  
 
 
