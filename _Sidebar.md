@@ -16,7 +16,7 @@
 [에약이 2초가 걸린다: 알람 비동기 처리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%95%8C%EB%9E%8C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC)  
 [WAS와 DB 연결 과정에서의 에러](https://github.com/woowacourse-teams/2022-teatime/wiki/WAS%EC%99%80-DB-%EC%97%B0%EA%B2%B0-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C%EC%9D%98-%EC%97%90%EB%9F%AC)  
 [더미데이터 100만개를 넣기 위한 여정](https://github.com/woowacourse-teams/2022-teatime/wiki/%EB%8D%94%EB%AF%B8%EB%8D%B0%EC%9D%B4%ED%84%B0-100%EB%A7%8C%EA%B0%9C%EB%A5%BC-%EB%84%A3%EA%B8%B0%EC%9C%84%ED%95%9C-%EC%97%AC%EC%A0%95)   
-[JPQL을 사용할 때는 join 타입을 명시하자](https://github.com/woowacourse-teams/2022-teatime/wiki/JPQL%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C%EB%8A%94-join-%ED%83%80%EC%9E%85%EC%9D%84-%EB%AA%85%EC%8B%9C%ED%95%98%EC%9E%90)
+[JPQL을 사용할 때는 join 타입을 꼭 명시하자](https://github.com/woowacourse-teams/2022-teatime/wiki/JPQL%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C%EB%8A%94-join-%ED%83%80%EC%9E%85%EC%9D%84-%EB%AA%85%EC%8B%9C%ED%95%98%EC%9E%90)
 
 # 👬기술 공유
 [Enum의 비교](https://github.com/woowacourse-teams/2022-teatime/wiki/%5BEnum-%EB%B9%84%EA%B5%90%5D-==-vs-equals())  
