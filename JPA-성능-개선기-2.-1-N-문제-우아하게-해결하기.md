@@ -96,5 +96,7 @@
 
 단 하나의 쿼리만 발생하는 것을 눈으로 확인할 수 있었다.  
 <img src="https://user-images.githubusercontent.com/52141636/193514943-1ac78d72-e610-4171-b9c7-fe43796dc2ab.png" width="70%" height="70%"/>
-
+  
+# 출처
+- [자바 ORM 표준 JPA 프로그래밍](http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&ejkGb=KOR&barcode=9788960777330)
 
