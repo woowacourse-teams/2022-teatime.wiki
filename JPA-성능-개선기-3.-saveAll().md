@@ -77,3 +77,6 @@ JPA로는 saveAll 호출 시 쿼리가 하나하나 발생하는 문제를 해�
         }
     }
 ```
+
+# 출처
+- [Hibernate Batch/Bulk Insert/Update](https://kwonnam.pe.kr/wiki/java/hibernate/batch)
