@@ -11,7 +11,8 @@
 [Teatime's Mysql 쿼리 최적화(feat.indexing)](https://github.com/woowacourse-teams/2022-teatime/wiki/Mysql-%EC%BF%BC%EB%A6%AC%EC%B5%9C%EC%A0%81%ED%99%94)  
 [Teatime's 톰켓 스레드 설정](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%ED%86%B0%EC%BC%93-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%84%A4%EC%A0%95)  
 [Teatime's JPA 성능 개선기 1. 쿼리 개수 및 시간 로깅](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-1.-%EC%BF%BC%EB%A6%AC-%EA%B0%9C%EC%88%98-%EB%B0%8F-%EC%8B%9C%EA%B0%84-%EB%A1%9C%EA%B9%85)  
-[Teatime's JPA 성능 개선기 2. 1+N 문제 해결하기](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-2.-1-%EB%8D%94%ED%95%98%EA%B8%B0-N-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0) 
+[Teatime's JPA 성능 개선기 2. 1+N 문제 해결하기](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-2.-1-%EB%8D%94%ED%95%98%EA%B8%B0-N-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)  
+[Teatime's JPA 성능 개선기 3. saveAll()](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-3.-saveAll()) 
 
 # 🚨트러블 슈팅
 [에약이 2초가 걸린다: 알람 비동기 처리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%95%8C%EB%9E%8C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC)  
