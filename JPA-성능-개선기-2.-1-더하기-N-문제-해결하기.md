@@ -118,8 +118,18 @@
 <img src="https://user-images.githubusercontent.com/52141636/193514943-1ac78d72-e610-4171-b9c7-fe43796dc2ab.png" width="70%" height="70%"/>
   
 # 추가로 생각해볼 점
+
+## 유지보수
+
 SQL문을 그대로 사용하다보니 가독성이 떨어지고 컴파일 타임에 SQL문을 확인할 수 없다는 단점이 발생했다.  
 Querydsl로 이 문제를 해결할 수 없을까 고민해봐야겠다.
+
+## 역정규화
+`1+N` 문제가 발생했던 근본적인 원인은 필요한 데이터가 Coach와 Schedule에 분산되어 있었기 때문이다.  
+
+지금은 조건에 맞는 스케줄이 존재하는지(isPossible)에 대한 데이터만 추가로 필요했지만,  
+해당 코치가 지금까지 완료한 면담수와 같이 더 많은 데이터가 필요하다면 이를 위한 테이블을 만드는 것을 고려해보는 것이 좋다.
+이처럼 기존에 한곳에서 저장하던 데이터를 분산하여 DB 성능을 개선하는 전략을 **역정규화**라고 한다.
 
 # 출처
 - [자바 ORM 표준 JPA 프로그래밍](http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&ejkGb=KOR&barcode=9788960777330)
