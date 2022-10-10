@@ -70,7 +70,7 @@
 ``` 
 
 ### domain
-결과값을 매핑할 때 `@SqlResultSetMapping`을 사용해서 도메인이 조금 지저분해졌다.
+`@NamedNativeQuery`로 쿼리를 선언하고, 결과값을 매핑할 때 `@SqlResultSetMapping`을 사용해서 도메인이 조금 지저분해졌다.  
 
 ```java
     @NoArgsConstructor(access = AccessLevel.PROTECTED)
