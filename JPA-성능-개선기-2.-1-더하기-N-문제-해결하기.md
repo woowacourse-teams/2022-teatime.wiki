@@ -30,7 +30,7 @@
 
 # 해결방안
 
-## 네이티브 SQL 사용 + DTO(인터페이스로 만듦)
+## 네이티브 SQL 사용
 
 1+N 문제를 해결하는 방법에는 3가지가 있다.  
 1. 페치조인
@@ -62,21 +62,41 @@
 ### Repository
 
 ```java
-    @Query(value = "SELECT c.id AS id, c.name AS name, c.description AS description, c.image AS image, EXISTS ("
-                + "SELECT * FROM schedule s2 WHERE s2.coach_id = c.id AND s2.local_date_time > NOW() AND s2.is_possible = TRUE ) AS possible "
-                + "FROM coach c ", nativeQuery = true)
+    public interface CoachRepository extends JpaRepository<Coach, Long> {
+
+        @Query(name = "findCoaches", nativeQuery = true)
         List<CoachWithPossible> findCoaches();
+    }
 ``` 
 
-### DTO
+### domain
+결과값을 매핑할 때 `@SqlResultSetMapping`을 사용해서 도메인이 조금 지저분해졌다.
 
 ```java
-    public interface CoachWithPossible {
-        Long getId();
-        String getName();
-        String getDescription();
-        String getImage();
-        Boolean getPossible();
+    @NoArgsConstructor(access = AccessLevel.PROTECTED)
+    @Getter
+    @Entity
+    @SqlResultSetMapping(
+            name = "CoachWithPossibleMapping",
+            classes = @ConstructorResult(
+                    targetClass = CoachWithPossible.class,
+                    columns = {
+                            @ColumnResult(name = "id", type = Long.class),
+                            @ColumnResult(name = "name", type = String.class),
+                            @ColumnResult(name = "description", type = String.class),
+                            @ColumnResult(name = "image", type = String.class),
+                            @ColumnResult(name = "possible", type = Boolean.class),
+                    }
+            )
+    )
+    @NamedNativeQuery(
+            name = "findCoaches",
+            query = "SELECT c.id AS id, c.name AS name, c.description AS description, c.image AS image, EXISTS ("
+                    + "SELECT * FROM schedule s2 WHERE s2.coach_id = c.id AND s2.local_date_time > NOW() AND s2.is_possible = TRUE ) AS possible "
+                    + "FROM coach c",
+                resultSetMapping = "CoachWithPossibleMapping")
+    public class Coach {
+        //(중략)
     }
 ```
 
