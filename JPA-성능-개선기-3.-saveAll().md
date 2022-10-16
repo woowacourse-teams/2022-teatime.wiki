@@ -78,5 +78,19 @@ JPA로는 saveAll 호출 시 쿼리가 하나하나 발생하는 문제를 해�
     }
 ```
 
+# 추가로 생각해볼 점
+
+## JPA와 JdbcTemplate을 함께 사용할 때 주의할 점
+
+JPA의 구조적인 한계 때문에 saveAll() 로직에서 JdbcTemplate을 사용할 수 밖에 없었다.  
+자연스레 JPA와 JdbcTemplate을 함께 사용하게 되었다.
+하나의 WAS에서 JPA와 JdbcTemplate을 함께 사용할 때 주의해야 할 점은 무엇일까?
+
+만약 JdbcTemplate을 조회 로직에서도 사용한다면 문제가 발생할 수 있다.  
+왜냐하면 JdbcTemplate은 영속성 컨텍스트를 거치지 않고 바로 DB를 조회하기 때문에 데이터 정합성에 문제가 발생할 수 있기 떄문이다.
+그래서 JdbcTemplate을 조회시 사용한다면 JdbcTemplate을 사용하기 전에 영속성 컨텍스트를 flush해서 데이터의 정합성을 보장해야 한다.
+
+JdbcTemplate 사용 전 flush를 AOP로 처리하는 방법도 추후에 고민해봐야겠다.
+
 # 출처
 - [Hibernate Batch/Bulk Insert/Update](https://kwonnam.pe.kr/wiki/java/hibernate/batch)
