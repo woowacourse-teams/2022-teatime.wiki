@@ -1,3 +1,4 @@
 [Teatime's JPA 성능 개선기 1. 쿼리 개수 및 시간 로깅](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-1.-%EC%BF%BC%EB%A6%AC-%EA%B0%9C%EC%88%98-%EB%B0%8F-%EC%8B%9C%EA%B0%84-%EB%A1%9C%EA%B9%85)  
 [Teatime's JPA 성능 개선기 2. 1+N 문제 해결하기](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-2.-1-%EB%8D%94%ED%95%98%EA%B8%B0-N-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)  
-[Teatime's JPA 성능 개선기 3. saveAll()](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-3.-saveAll()) 
+[Teatime's JPA 성능 개선기 3. 페치 조인](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-3.-%ED%8E%98%EC%B9%98%EC%A1%B0%EC%9D%B8)
+[Teatime's JPA 성능 개선기 4. saveAll()](https://github.com/woowacourse-teams/2022-teatime/wiki/JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-3.-saveAll()) 
