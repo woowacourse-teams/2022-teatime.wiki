@@ -65,7 +65,7 @@
 
 #### 실제 쿼리
 
-![페치조인쿼리](https://user-images.githubusercontent.com/52141636/196041974-440dbac5-cf28-4081-b0db-e93de8c52cc6.png)
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/52141636/196042639-721e4654-6551-4501-9fdd-c21b5a38548f.png">
 
 # 추가로 생각해볼 점
 
