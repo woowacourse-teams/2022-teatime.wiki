@@ -12,9 +12,9 @@
 import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 
-const Reservation = lazy(() => import('@pages/Reservation'));
 const Home = lazy(() => import('@pages/Home'));
 const Certification = lazy(() => import('@pages/Certification'));
+const Reservation = lazy(() => import('@pages/Reservation'));
 const Schedule = lazy(() => import('@pages/Schedule'));
 // ...생략
 
