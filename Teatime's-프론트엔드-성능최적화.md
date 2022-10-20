@@ -47,7 +47,7 @@ export default App;
 
 <img width="600" alt="splitting" src="https://user-images.githubusercontent.com/48676844/196933763-9a2e1290-48b9-4cea-a43d-9b0878869720.png">
 
-
+<br>
 <br>
  
 ## Layout Shift 방지
