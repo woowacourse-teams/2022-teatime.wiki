@@ -11,7 +11,6 @@
 [Teatime's Mysql 쿼리 최적화(feat.indexing)](https://github.com/woowacourse-teams/2022-teatime/wiki/Mysql-%EC%BF%BC%EB%A6%AC%EC%B5%9C%EC%A0%81%ED%99%94)  
 [Teatime's JPA 쿼리 성능 개선기](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)  
 [Teatime's 톰켓 스레드 설정](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%ED%86%B0%EC%BC%93-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%84%A4%EC%A0%95)
-
 [Teatime's 프론트엔드 성능최적화](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94)
 
 # 🚨트러블 슈팅
