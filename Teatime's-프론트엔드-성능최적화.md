@@ -75,7 +75,7 @@ LightHouse에서 Layout Shift를 줄이고 CLS를 개선하기 위해 이미지 
 
 <img width="907" alt="스크린샷 2022-10-20 오후 10 26 00" src="https://user-images.githubusercontent.com/48676844/196961191-c17340aa-a3de-4ff5-a097-62e7722a79c1.png">
 
-
+<br>
 <br>
 
 ## 같은 요청에 대한 캐싱
