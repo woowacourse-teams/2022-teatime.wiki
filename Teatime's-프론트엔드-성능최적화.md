@@ -43,7 +43,7 @@ export default App;
 
 <br>
  
-[webpack-bundle-analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)는 웹팩을 이용하여 번들링되는 모듈들을 시각적으로 표현해준다. 코드스플리팅 적용후 를 webpack-bundle-analyzer 이용하여 번들사이즈를 분석하였다. 기존에는 커다란 하나의 덩어리였던 번들이 각각 쪼개진 것을 확인할 수 있다. 초기 로드되는 번들사이즈는 394KB에서 236KB로 감소했다.
+[webpack-bundle-analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)는 웹팩을 이용하여 번들링되는 모듈들을 시각적으로 표현해준다. 코드스플리팅 적용후 bundle analyzer를 이용하여 번들사이즈를 분석하였다. 기존에는 커다란 하나의 덩어리였던 번들이 각각 쪼개진 것을 확인할 수 있다. 초기 로드되는 번들사이즈는 394KB에서 236KB로 감소했다.
 
 <img width="600" alt="splitting" src="https://user-images.githubusercontent.com/48676844/196933763-9a2e1290-48b9-4cea-a43d-9b0878869720.png">
 
