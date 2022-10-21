@@ -3,6 +3,8 @@
 [커밋 메세지](https://github.com/woowacourse-teams/2022-teatime/wiki/commit-message-convention)
 
 # 🛠️기술 적용 문서화
+[Front-End](https://github.com/woowacourse-teams/2022-teatime/wiki/Front-End)
+[Back-End](https://github.com/woowacourse-teams/2022-teatime/wiki/Back-End)
 [Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
 [Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)  
 [Teatime's Logging](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-Logging)  
