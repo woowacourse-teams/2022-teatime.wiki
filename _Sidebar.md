@@ -7,17 +7,6 @@
 
 [Back-End](https://github.com/woowacourse-teams/2022-teatime/wiki/Back-End)
 
-[Teatime's RestDocs](https://github.com/woowacourse-teams/2022-teatime/wiki/TeaTime's-REST-Docs)  
-[Teatime's CI/CD](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-CI-CD)  
-[Teatime's Logging](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-Logging)  
-[Teatime's 테스트 자동화](https://github.com/woowacourse-teams/2022-teatime/wiki/Github-Action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94)    
-[Teatime's mocking](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-ControllerTest)  
-[Teatime's Mysql 쿼리 최적화(feat.indexing)](https://github.com/woowacourse-teams/2022-teatime/wiki/Mysql-%EC%BF%BC%EB%A6%AC%EC%B5%9C%EC%A0%81%ED%99%94)  
-[Teatime's JPA 쿼리 성능 개선기](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-JPA-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)  
-[Teatime's 톰켓 스레드 설정](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%ED%86%B0%EC%BC%93-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%84%A4%EC%A0%95)<br />
-[Teatime's 프론트엔드 성능최적화](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94)<br />
-[Teatime's 웹 접근성 개선](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%9C%EC%84%A0)
-
 # 🚨트러블 슈팅
 [에약이 2초가 걸린다: 알람 비동기 처리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%95%8C%EB%9E%8C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC)  
 [WAS와 DB 연결 과정에서의 에러](https://github.com/woowacourse-teams/2022-teatime/wiki/WAS%EC%99%80-DB-%EC%97%B0%EA%B2%B0-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C%EC%9D%98-%EC%97%90%EB%9F%AC)  
