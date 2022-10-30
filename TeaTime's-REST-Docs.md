@@ -1,6 +1,7 @@
 # Rest Docs 적용 방법
 
-- 빌드 구성, 테스트 코드 설정은 해 둔 상태. 참고: [https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#getting-started-build-configuration](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#getting-started-build-configuration)
+- 빌드 구성, 테스트 코드 설정은 해 둔 상태.  
+참고: [https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#getting-started-build-configuration](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#getting-started-build-configuration)
 
 ### 문서화 흐름 요약
 
