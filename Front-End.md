@@ -3,3 +3,5 @@
 [웹 접근성 개선](https://github.com/woowacourse-teams/2022-teatime/wiki/Teatime's-%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%9C%EC%84%A0)
 
 [스케줄 상태관리](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%8A%A4%EC%BC%80%EC%A4%84-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC)
+
+[사용자 피드백에 대한 경험](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B2%BD%ED%97%98)
