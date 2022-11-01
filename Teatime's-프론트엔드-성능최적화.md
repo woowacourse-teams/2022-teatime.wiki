@@ -123,3 +123,14 @@ useEffect(() => {
     })();
   }, []);
 ```
+
+<br>
+
+## lazy loading
+
+추가적으로 크루의 메인페이지에서, 예약할 수 있는 코치 목록 이미지가 늘어나면서, 불러와야하는 이미지 개수가 많아졌기 때문에 lazy-loading을 적용해보았다. intersectionObserver를 이용하여 이미지를 추가로 불러오는것을 볼 수 있다.
+
+
+![lazy](https://user-images.githubusercontent.com/48676844/199239154-01de7a76-d50a-4f37-a8b6-d08413dc1acc.gif)
+
+
