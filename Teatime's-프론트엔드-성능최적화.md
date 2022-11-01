@@ -128,9 +128,64 @@ useEffect(() => {
 
 ## lazy loading
 
-추가적으로 크루의 메인페이지에서, 예약할 수 있는 코치 목록 이미지가 늘어나면서, 불러와야하는 이미지 개수가 많아졌기 때문에 lazy-loading을 적용해보았다. intersectionObserver를 이용하여 이미지를 추가로 불러오는것을 볼 수 있다.
+추가적으로 크루의 메인페이지에서, 예약할 수 있는 코치 목록 이미지가 늘어나면서, 불러와야하는 이미지 개수가 많아졌기 때문에 lazy-loading을 적용해보았다. intersectionObserver를 이용하여 이미지를 감지하면 추가로 불러오도록 구현하였다.
+
+먼저 useIntersectionObserver훅을 구현하였다.
+
+```js
+import { RefObject, useEffect, useState } from 'react';
+
+const useIntersectionObserver = (
+  elementRef: RefObject<Element>,
+  { threshold = 0, root = null, rootMargin = '0%' }: IntersectionObserverInit
+) => {
+  const [entry, setEntry] = useState<IntersectionObserverEntry>();
+
+  const isIntersecting = entry?.isIntersecting;
+
+  const updateEntry = ([entry]: IntersectionObserverEntry[]) => {
+    setEntry(entry);
+  };
+
+  useEffect(() => {
+    const node = elementRef?.current;
+
+    if (isIntersecting || !node) return;
+
+    const options = { threshold, root, rootMargin };
+    const observer = new IntersectionObserver(updateEntry, options);
+
+    observer.observe(node);
+
+    return () => observer.disconnect();
+  }, [elementRef?.current, threshold, root, rootMargin, isIntersecting]);
+
+  return entry;
+};
+
+export default useIntersectionObserver;
+```
+
+<br>
+
+사용하는 컴포넌트에서는 ref, option을 받아 intersecting 상태를 이용하면 된다.
+
+```js
+const Card = () => {
+  const imgRef = useRef<HTMLImageElement | null>(null);
+  const entry = useIntersectionObserver(imgRef, { rootMargin: '5%' });
+  const isVisible = entry?.isIntersecting;
+
+  // ....
+}
+
+```
+
+<br>
+
+
+
+이제 ref를 통해 이미지가 감지되면 추가적으로 이미지를 불러오는 것을 볼 수 있다.
 
 
 ![lazy](https://user-images.githubusercontent.com/48676844/199239154-01de7a76-d50a-4f37-a8b6-d08413dc1acc.gif)
-
-
