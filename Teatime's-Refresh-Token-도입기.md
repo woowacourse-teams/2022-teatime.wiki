@@ -1,4 +1,4 @@
-# 티타임 Refresh Token 도입기
+# Refresh Token 도입기
 
 읽기 전 배경지식을 위한 글!
 [인증을-어떻게-구현할-것인가](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%ED%98%84%ED%95%A0-%EA%B2%83%EC%9D%B8%EA%B0%80)
