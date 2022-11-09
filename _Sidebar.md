@@ -20,4 +20,4 @@
 [트랜잭션: JPA는 트랜잭션 단위로 동작한다.](https://github.com/woowacourse-teams/2022-teatime/wiki/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98:-JPA%EB%8A%94-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%9C%EB%8B%A4.)  
 [JPQL과 JPA가 지원하는 검색 방법 맛보기](https://github.com/woowacourse-teams/2022-teatime/wiki/JPQL%EA%B3%BC-JPA%EA%B0%80-%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-%EC%A1%B0%ED%9A%8C-%EB%B0%A9%EB%B2%95-%EB%A7%9B%EB%B3%B4%EA%B8%B0)  
 [무중단 배포란?](https://github.com/woowacourse-teams/2022-teatime/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC%EB%9E%80%3F)  
-[인증을 어떻게 구현할 것인가(미완)](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%ED%98%84%ED%95%A0-%EA%B2%83%EC%9D%B8%EA%B0%80-(%EB%AF%B8%EC%99%84))
+[인증을 어떻게 구현할 것인가](https://github.com/woowacourse-teams/2022-teatime/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%ED%98%84%ED%95%A0-%EA%B2%83%EC%9D%B8%EA%B0%80)
